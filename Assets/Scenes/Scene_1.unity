@@ -149,7 +149,6 @@ Transform:
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
-  - {fileID: 74233802}
   - {fileID: 337936134}
   m_Father: {fileID: 130971627}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
@@ -165,6 +164,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 973936b82b5408f4486daf3caa432895, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ActiveWeapon
+  currentActiveWeapon: {fileID: 0}
 --- !u!1001 &73159015
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -227,138 +227,6 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 6599515838673502014, guid: 1d4dc895732ae6b4bb1a1b099a2b4337, type: 3}
   m_PrefabInstance: {fileID: 73159015}
   m_PrefabAsset: {fileID: 0}
---- !u!1 &74233801
-GameObject:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  serializedVersion: 6
-  m_Component:
-  - component: {fileID: 74233802}
-  - component: {fileID: 74233803}
-  - component: {fileID: 74233804}
-  - component: {fileID: 74233805}
-  m_Layer: 0
-  m_Name: Sword
-  m_TagString: Untagged
-  m_Icon: {fileID: 0}
-  m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
-  m_IsActive: 1
---- !u!4 &74233802
-Transform:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 74233801}
-  serializedVersion: 2
-  m_LocalRotation: {x: -0, y: -0, z: 0.90364075, w: 0.42829135}
-  m_LocalPosition: {x: 0.26, y: 0.92, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
-  m_ConstrainProportionsScale: 0
-  m_Children: []
-  m_Father: {fileID: 31798471}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 129.282}
---- !u!212 &74233803
-SpriteRenderer:
-  serializedVersion: 3
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 74233801}
-  m_Enabled: 1
-  m_CastShadows: 0
-  m_ReceiveShadows: 0
-  m_DynamicOccludee: 1
-  m_StaticShadowCaster: 0
-  m_MotionVectors: 1
-  m_LightProbeUsage: 1
-  m_ReflectionProbeUsage: 1
-  m_RayTracingMode: 0
-  m_RayTraceProcedural: 0
-  m_RayTracingAccelStructBuildFlagsOverride: 0
-  m_RayTracingAccelStructBuildFlags: 1
-  m_SmallMeshCulling: 1
-  m_ForceMeshLod: -1
-  m_MeshLodSelectionBias: 0
-  m_RenderingLayerMask: 1
-  m_RendererPriority: 0
-  m_Materials:
-  - {fileID: 2100000, guid: a97c105638bdf8b4a8650670310a4cd3, type: 2}
-  m_StaticBatchInfo:
-    firstSubMesh: 0
-    subMeshCount: 0
-  m_StaticBatchRoot: {fileID: 0}
-  m_ProbeAnchor: {fileID: 0}
-  m_LightProbeVolumeOverride: {fileID: 0}
-  m_ScaleInLightmap: 1
-  m_ReceiveGI: 1
-  m_PreserveUVs: 0
-  m_IgnoreNormalsForChartDetection: 0
-  m_ImportantGI: 0
-  m_StitchLightmapSeams: 1
-  m_SelectedEditorRenderState: 0
-  m_MinimumChartSize: 4
-  m_AutoUVMaxDistance: 0.5
-  m_AutoUVMaxAngle: 89
-  m_LightmapParameters: {fileID: 0}
-  m_GlobalIlluminationMeshLod: 0
-  m_SortingLayerID: 0
-  m_SortingLayer: 0
-  m_SortingOrder: 1
-  m_MaskInteraction: 0
-  m_Sprite: {fileID: 21300000, guid: a11ab1793ceae804c89b704403fe9b21, type: 3}
-  m_Color: {r: 1, g: 1, b: 1, a: 1}
-  m_FlipX: 0
-  m_FlipY: 0
-  m_DrawMode: 0
-  m_Size: {x: 1.125, y: 1}
-  m_AdaptiveModeThreshold: 0.5
-  m_SpriteTileMode: 0
-  m_WasSpriteAssigned: 1
-  m_SpriteSortPoint: 0
-  m_BlendShapeWeights: []
---- !u!95 &74233804
-Animator:
-  serializedVersion: 7
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 74233801}
-  m_Enabled: 1
-  m_Avatar: {fileID: 0}
-  m_Controller: {fileID: 9100000, guid: da4f476f21368764687ae111d89fea34, type: 2}
-  m_CullingMode: 0
-  m_UpdateMode: 0
-  m_ApplyRootMotion: 0
-  m_LinearVelocityBlending: 0
-  m_StabilizeFeet: 0
-  m_AnimatePhysics: 0
-  m_WarningMessage: 
-  m_HasTransformHierarchy: 1
-  m_AllowConstantClipSamplingOptimization: 1
-  m_KeepAnimatorStateOnDisable: 0
-  m_WriteDefaultValuesOnDisable: 0
---- !u!114 &74233805
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 74233801}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: a66b258ca5f35f14f8e2d0d54af13f25, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::Sword
-  slashAnimPrefab: {fileID: 8036137827297578366, guid: 099a83ca9022c8e4982a2c65ce57582a, type: 3}
-  slashAnimSpawnPoint: {fileID: 337936134}
-  weaponCollider: {fileID: 1001735101}
-  swordAttackCD: 0.5
 --- !u!1 &108243903
 GameObject:
   m_ObjectHideFlags: 0
@@ -2993,7 +2861,7 @@ Tilemap:
       m_AnimatedSprites:
       - {fileID: -1912270100, guid: 8c22a47d9170b9f48ad2b7a841abb8d8, type: 3}
       - {fileID: 1515897499, guid: 5722df8cf0a2b1c4ea1f77167d41a11c, type: 3}
-      m_AnimationSpeed: 1.226673
+      m_AnimationSpeed: 1.2129364
       m_AnimationTimeOffset: 0
       m_Flags: 0
   - first: {x: 2, y: -7, z: 0}
@@ -3002,7 +2870,7 @@ Tilemap:
       m_AnimatedSprites:
       - {fileID: -473524823, guid: 8c22a47d9170b9f48ad2b7a841abb8d8, type: 3}
       - {fileID: 1395453387, guid: 5722df8cf0a2b1c4ea1f77167d41a11c, type: 3}
-      m_AnimationSpeed: 1.4481556
+      m_AnimationSpeed: 1.5457447
       m_AnimationTimeOffset: 0
       m_Flags: 0
   - first: {x: -2, y: -6, z: 0}
@@ -3011,7 +2879,7 @@ Tilemap:
       m_AnimatedSprites:
       - {fileID: -1912270100, guid: 8c22a47d9170b9f48ad2b7a841abb8d8, type: 3}
       - {fileID: 1515897499, guid: 5722df8cf0a2b1c4ea1f77167d41a11c, type: 3}
-      m_AnimationSpeed: 1.5956349
+      m_AnimationSpeed: 1.1076242
       m_AnimationTimeOffset: 0
       m_Flags: 0
   - first: {x: -1, y: -6, z: 0}
@@ -3038,7 +2906,7 @@ Tilemap:
       m_AnimatedSprites:
       - {fileID: -473524823, guid: 8c22a47d9170b9f48ad2b7a841abb8d8, type: 3}
       - {fileID: 1395453387, guid: 5722df8cf0a2b1c4ea1f77167d41a11c, type: 3}
-      m_AnimationSpeed: 1.9399841
+      m_AnimationSpeed: 1.8703485
       m_AnimationTimeOffset: 0
       m_Flags: 0
   - first: {x: -2, y: -5, z: 0}
@@ -3047,7 +2915,7 @@ Tilemap:
       m_AnimatedSprites:
       - {fileID: 952853011, guid: 8c22a47d9170b9f48ad2b7a841abb8d8, type: 3}
       - {fileID: -191988244, guid: 5722df8cf0a2b1c4ea1f77167d41a11c, type: 3}
-      m_AnimationSpeed: 1.0113912
+      m_AnimationSpeed: 1.6212261
       m_AnimationTimeOffset: 0
       m_Flags: 0
   - first: {x: 0, y: -5, z: 0}
@@ -3065,7 +2933,7 @@ Tilemap:
       m_AnimatedSprites:
       - {fileID: 952853011, guid: 8c22a47d9170b9f48ad2b7a841abb8d8, type: 3}
       - {fileID: -191988244, guid: 5722df8cf0a2b1c4ea1f77167d41a11c, type: 3}
-      m_AnimationSpeed: 1.967243
+      m_AnimationSpeed: 1.168591
       m_AnimationTimeOffset: 0
       m_Flags: 0
   - first: {x: 4, y: -4, z: 0}
@@ -3074,7 +2942,7 @@ Tilemap:
       m_AnimatedSprites:
       - {fileID: -1300226561, guid: 8c22a47d9170b9f48ad2b7a841abb8d8, type: 3}
       - {fileID: -2010966947, guid: 5722df8cf0a2b1c4ea1f77167d41a11c, type: 3}
-      m_AnimationSpeed: 1.6701443
+      m_AnimationSpeed: 1.626478
       m_AnimationTimeOffset: 0
       m_Flags: 0
   m_TileAssetArray:
@@ -4155,6 +4023,7 @@ GameObject:
   - component: {fileID: 280786675}
   - component: {fileID: 280786677}
   - component: {fileID: 280786676}
+  - component: {fileID: 280786678}
   m_Layer: 5
   m_Name: Inventory Slot
   m_TagString: Untagged
@@ -4221,6 +4090,19 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 280786674}
   m_CullTransparentMesh: 1
+--- !u!114 &280786678
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 280786674}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6a6f64115cc080d4db4a95dd283740df, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::InventorySlot
+  weaponInfo: {fileID: 11400000, guid: 821c2d681405f3149ac5020bdb2a89a7, type: 2}
 --- !u!4 &293128277 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 6599515838673502014, guid: 1d4dc895732ae6b4bb1a1b099a2b4337, type: 3}
@@ -8638,11 +8520,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 4549050945883678448, guid: 7120984ac3cdfea4bbb41ad7ceaeb395, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 8.545246
+      value: 9.54
       objectReference: {fileID: 0}
     - target: {fileID: 4549050945883678448, guid: 7120984ac3cdfea4bbb41ad7ceaeb395, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 0.7381973
+      value: 1.65
       objectReference: {fileID: 0}
     - target: {fileID: 4549050945883678448, guid: 7120984ac3cdfea4bbb41ad7ceaeb395, type: 3}
       propertyPath: m_LocalPosition.z
@@ -8692,6 +8574,7 @@ GameObject:
   - component: {fileID: 608699268}
   - component: {fileID: 608699270}
   - component: {fileID: 608699269}
+  - component: {fileID: 608699271}
   m_Layer: 5
   m_Name: Inventory Slot (3)
   m_TagString: Untagged
@@ -8758,6 +8641,19 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 608699267}
   m_CullTransparentMesh: 1
+--- !u!114 &608699271
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 608699267}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6a6f64115cc080d4db4a95dd283740df, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::InventorySlot
+  weaponInfo: {fileID: 0}
 --- !u!1 &619394800
 GameObject:
   m_ObjectHideFlags: 0
@@ -9014,6 +8910,7 @@ GameObject:
   - component: {fileID: 845533520}
   - component: {fileID: 845533522}
   - component: {fileID: 845533521}
+  - component: {fileID: 845533523}
   m_Layer: 5
   m_Name: Inventory Slot (4)
   m_TagString: Untagged
@@ -9080,6 +8977,19 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 845533519}
   m_CullTransparentMesh: 1
+--- !u!114 &845533523
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 845533519}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6a6f64115cc080d4db4a95dd283740df, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::InventorySlot
+  weaponInfo: {fileID: 0}
 --- !u!1001 &859929974
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -9394,7 +9304,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!4 &1001735101
 Transform:
   m_ObjectHideFlags: 0
@@ -10354,6 +10264,7 @@ GameObject:
   - component: {fileID: 1505560707}
   - component: {fileID: 1505560709}
   - component: {fileID: 1505560708}
+  - component: {fileID: 1505560710}
   m_Layer: 5
   m_Name: Inventory Slot (2)
   m_TagString: Untagged
@@ -10420,6 +10331,19 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1505560706}
   m_CullTransparentMesh: 1
+--- !u!114 &1505560710
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1505560706}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6a6f64115cc080d4db4a95dd283740df, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::InventorySlot
+  weaponInfo: {fileID: 11400000, guid: fc0a17e2f08e6254e8b5372515532a0e, type: 2}
 --- !u!1 &1524749237
 GameObject:
   m_ObjectHideFlags: 0
@@ -15668,6 +15592,7 @@ GameObject:
   - component: {fileID: 2003252350}
   - component: {fileID: 2003252352}
   - component: {fileID: 2003252351}
+  - component: {fileID: 2003252353}
   m_Layer: 5
   m_Name: Inventory Slot (1)
   m_TagString: Untagged
@@ -15734,6 +15659,19 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 2003252349}
   m_CullTransparentMesh: 1
+--- !u!114 &2003252353
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2003252349}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6a6f64115cc080d4db4a95dd283740df, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::InventorySlot
+  weaponInfo: {fileID: 11400000, guid: 95c4ca9fd2e8b1149a39a3c61c0b74f9, type: 2}
 --- !u!1001 &2015474118
 PrefabInstance:
   m_ObjectHideFlags: 0
